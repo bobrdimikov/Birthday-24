@@ -100,10 +100,10 @@ a {
   /* Первый экран */
   .hero {
     min-height: auto;
-    min-height: 100svh;
-    padding-top: 45px;
-    padding-bottom: 35px;
-    gap: 55px;
+    min-height: auto;
+    padding-top: auto;
+    padding-bottom: auto;
+    gap: auto;
   }
 
   .hero-kicker {
