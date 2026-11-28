@@ -16,25 +16,11 @@
 
   <main>
     <section class="hero section-wrap">
-      <div class="hero-kicker"><span class="dot"></span> СОБЫТИЕ, КОТОРОЕ НЕЛЬЗЯ ПРОПУСТИТЬ</div>
       <div class="hero-title-wrap">
         <p class="eyebrow">24 года бобру димикову</p>
-        <h1>день рождения<br><em>бобра</em> димикова<span class="asterisk">*</span></h1>
+        <h1>день рождения<br><em>бобра</em> димикова</h1>
         <p class="hero-note">24 — отличный возраст, чтобы собрать друзей.</p>
       </div>
-      <div class="hero-bottom">
-        <div>
-          <div class="small-label">ДО ВСТРЕЧИ ОСТАЛОСЬ</div>
-          <div class="countdown" id="countdown">
-            <div><strong id="days">—</strong><span>дней</span></div>
-            <div><strong id="hours">—</strong><span>часов</span></div>
-            <div><strong id="minutes">—</strong><span>минут</span></div>
-            <div><strong id="seconds">—</strong><span>секунд</span></div>
-          </div>
-        </div>
-        <div class="hero-date"><span class="small-label">СОХРАНИ ДАТУ</span><strong id="hero-date">Укажи дату</strong><span id="hero-time">и время</span></div>
-      </div>
-      <div class="hero-stamp" aria-hidden="true">B<br>DAY</div>
     </section>
 
     <section class="intro section-wrap">
@@ -44,6 +30,7 @@
         <div class="intro-copy">
           <p>Кажется, пришло время собрать всех любимых людей в одном месте. У бобра димикова намечается день рождения — и без вас это будет просто обычный день у плотины.</p>
           <p>Приходите обниматься, смеяться, вкусно есть и создавать истории, которые потом будем вспоминать.</p>
+          <p>Если у вас есть ограничения по передвижению (например, будет поздно добираться домой или неудобно ехать к месту встречи), то сообщите, мы разберёмся.</p>
           <a class="text-link" href="#details">ПОДРОБНОСТИ ВСТРЕЧИ <span>↓</span></a>
         </div>
       </div>
@@ -75,24 +62,9 @@
         <div class="wishlist">
           <div class="wishlist-heading"><span class="card-label">ВИШЛИСТ</span><span class="small-label">ВЫБИРАЙ И БРОНИРУЙ</span></div>
           <div id="gift-list"></div>
-          <p class="micro-note">Брони статичны в рамках этого браузера. Для общего списка подарков между гостями подключи Firebase или Supabase.</p>
+          <a class="pill-link wishlist-button" href="https://docs.google.com/spreadsheets/d/1k0IWrOw-o1EIEfk-tMGnbq2C13Oywr5SJjcNEMXviFo/edit?usp=sharing" target="_blank" rel="noopener noreferrer"> ОТКРЫТЬ ВИШЛИСТ <span>↗</span> </a>
+          <p class="wishlist-caption"> Маленькие желания, которые могут стать большими радостями.</p>
         </div>
-      </div>
-    </section>
-
-    <section class="rsvp section-wrap">
-      <div class="section-index">04 / ПОДТВЕРЖДЕНИЕ</div>
-      <div class="rsvp-inner">
-        <div><span class="card-label">БУДЕШЬ?</span><h2>Очень<br><em>ждём!</em></h2><p>Дай знать, получится ли прийти. бобр должен знать, сколько заготовить угощений.</p></div>
-        <form id="rsvp-form" class="rsvp-form">
-          <label>ТВОЁ ИМЯ<input id="rsvp-name" type="text" maxlength="50" placeholder="Имя и фамилия" required></label>
-          <label>ПОЛУЧИТСЯ ПРИЙТИ?
-            <select id="rsvp-answer"><option value="Да, буду!">Да, буду!</option><option value="Пока не уверен(а)">Пока не уверен(а)</option><option value="К сожалению, не получится">К сожалению, не получится</option></select>
-          </label>
-          <label>КОММЕНТАРИЙ <textarea id="rsvp-comment" rows="2" placeholder="Например, буду не один"></textarea></label>
-          <button type="submit" class="dark-button">ОТПРАВИТЬ ОТВЕТ <span>↗</span></button>
-          <p class="form-status" id="rsvp-status" aria-live="polite"></p>
-        </form>
       </div>
     </section>
   </main>
